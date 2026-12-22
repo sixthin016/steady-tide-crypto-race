@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+api-key.txt
+claim-code.txt
+.steady-tide-state.json
